@@ -1,0 +1,216 @@
+:root{
+    --travel-white: #ffffff;
+    --travel-black: #000000;
+    --travel-gray: #bfb9b9;
+    --travel-orange: #ff5722;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--travel-white);
+    color: var(--travel-black);
+}
+
+.navbar {
+    background-color: var(--travel-black);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--travel-white);
+}
+
+.navbar-brand i {
+    color: var(--travel-orange);
+}
+
+.nav-link {
+    color: var(--travel-gray);
+    font-size: 15px;
+    margin: 0 12px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--travel-orange);
+}
+
+.nav-link.active {
+    color: var(--travel-orange) !important;
+    font-weight: 600;
+}
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("../assets/puente.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero-section p {
+    font-size: 18px;
+    color: #e0e0e0;
+    font-weight: 400;
+}
+
+.cta-btn {
+    background-color: var(--travel-orange);
+    color: var(--travel-black);
+    border: none;
+    padding: 12px 28px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: var(--travel-orange);
+    color: var(--travel-black);
+}
+
+.destination-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-text {
+    font-weight: 400;
+}
+
+.card-link {
+    color: var(--travel-orange);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.card-link .arrow {
+    margin-left: 6px;
+    transition: 0.3s ease;
+}
+
+.card-link:hover {
+    color: var(--travel-black);
+}
+
+.card-link:hover .arrow {
+    margin-left: 10px;
+}
+
+.testimonials-section {
+    background-color: var(--travel-black);
+    padding: 80px 0;
+}
+
+.testimonial-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid var(--travel-orange);
+    object-fit: cover;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: #bfbfbf;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.testimonial-author {
+    color: var(--travel-orange);
+    font-weight: 600;
+}
+
+.carousel-indicators {
+    bottom: -40px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #888;
+    opacity: 1;
+}
+
+.carousel-indicators .active {
+    background-color: var(--travel-orange);
+}
+
+.section-title {
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--travel-orange);
+    transform: translateX(-50%);
+}
+
+.contact-card i {
+    color: var(--travel-orange);
+}
+
+.footer {
+    background-color: var(--travel-black);
+    border-top: 4px solid var(--travel-orange);
+    padding: 60px 0 20px;
+}
+
+.footer h5 {
+    color: var(--travel-orange);
+}
+
+.footer-link {
+    color: var(--travel-white);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-link:hover {
+    color: var(--travel-orange);
+}
+
+.social-icons a {
+    color: var(--travel-white);
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--travel-orange);
+}
